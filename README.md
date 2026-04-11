@@ -104,12 +104,12 @@ platform strategy.
 ---
 
 ## 🔗 Links
-- 🌐 [Portfolio](#)
-- 💼 [LinkedIn](#)
-- 🏆 [CodeBasics Resume Project Challenge](https://codebasics.io/event/codebasics-resume-project-challenge)
+- 🌐 [Portfolio](https://codebasics.io/portfolio/Mrunal-Deshpande)
+- 💼 [LinkedIn](https://www.linkedin.com/in/deshpandemrunal/)
+  
 
 ---
 
 ## 👩‍💻 Author
 **Mrunal Deshpande**
-[LinkedIn](#) | [Portfolio](#) | [GitHub](#)
+[LinkedIn](https://www.linkedin.com/in/deshpandemrunal/) | [Portfolio](https://codebasics.io/portfolio/Mrunal-Deshpande) 
